@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" name="viewport"/>
+<meta content="#160d25" name="theme-color"/>
+<title>Piano Marietta — Río Amazonas</title>
+
+<link href="styles.css" rel="stylesheet"/></head>
+<body>
+<main class="game" id="game">
+<div aria-hidden="true" class="scenery">
+<svg preserveaspectratio="xMidYMid slice" viewbox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<lineargradient id="sky" x2="0" y2="1"><stop stop-color="#32104f"></stop><stop offset=".46" stop-color="#e64ca6"></stop><stop offset="1" stop-color="#351b59"></stop></lineargradient>
+<lineargradient id="water" x2="0" y2="1"><stop stop-color="#743b89"></stop><stop offset=".45" stop-color="#48256f"></stop><stop offset="1" stop-color="#170f35"></stop></lineargradient>
+<lineargradient id="sun"><stop stop-color="#ffb6d8"></stop><stop offset="1" stop-color="#ffcf80"></stop></lineargradient>
+<lineargradient id="riverlight"><stop stop-color="#ff8acb" stop-opacity=".05"></stop><stop offset=".5" stop-color="#ff8acb" stop-opacity=".8"></stop><stop offset="1" stop-color="#ff8acb" stop-opacity=".05"></stop></lineargradient>
+<filter id="blur"><fegaussianblur stddeviation="18"></fegaussianblur></filter>
+<g id="tree"><path d="M0 150 Q8 80 0 0" fill="none" stroke="#21102f" stroke-width="19"></path><path d="M0 80 Q-60 25 -90 42 Q-42 18 -7 57 M0 65 Q55 8 92 25 Q43 22 8 49" fill="none" stroke="#20102f" stroke-width="9"></path><g fill="#20122f"><ellipse cx="-65" cy="35" rx="62" ry="25"></ellipse><ellipse cx="65" cy="19" rx="65" ry="26"></ellipse><ellipse cx="0" cy="5" rx="74" ry="32"></ellipse><ellipse cx="-5" cy="63" rx="53" ry="23"></ellipse></g><g fill="#6b2d70" opacity=".6"><ellipse cx="-63" cy="30" rx="38" ry="12"></ellipse><ellipse cx="58" cy="17" rx="42" ry="13"></ellipse></g></g>
+<g id="leaf"><path d="M0 0 Q-55 -50 -90 -5 Q-44 32 0 0 Q45 -45 90 -5 Q44 32 0 0" fill="#241139"></path><path d="M-83 -4 Q0 0 83 -4" fill="none" stroke="#8e438c" stroke-width="2"></path></g>
+</defs>
+<rect fill="url(#sky)" height="900" width="1600"></rect>
+<circle cx="800" cy="250" fill="#ffb7a9" filter="url(#blur)" opacity=".23" r="115"></circle>
+<circle cx="800" cy="250" fill="url(#sun)" r="75"></circle>
+<path d="M0 300 Q230 255 420 300 T800 290 T1200 305 T1600 270 L1600 440 L0 440Z" fill="#27143e" opacity=".8"></path>
+<!-- línea de árboles del horizonte -->
+<g opacity=".98"><use href="#tree" transform="translate(60 310) scale(1.4)"></use><use href="#tree" transform="translate(180 320) scale(1.1)"></use><use href="#tree" transform="translate(320 300) scale(1.35)"></use><use href="#tree" transform="translate(480 325) scale(1.05)"></use><use href="#tree" transform="translate(1120 318) scale(1.2)"></use><use href="#tree" transform="translate(1270 305) scale(1.45)"></use><use href="#tree" transform="translate(1440 320) scale(1.2)"></use><use href="#tree" transform="translate(1550 300) scale(1.4)"></use></g>
+<!-- río con curvas serpenteantes -->
+<path d="M-80 445 C190 370 280 500 500 430 S760 380 900 450 S1190 525 1320 430 S1510 385 1690 450 L1690 940 L-80 940Z" fill="url(#water)"></path>
+<path d="M-80 445 C190 370 280 500 500 430 S760 380 900 450 S1190 525 1320 430 S1510 385 1690 450" fill="none" opacity=".55" stroke="#f56fc2" stroke-width="7"></path>
+<path d="M-80 500 C180 420 310 540 500 480 S760 430 900 500 S1190 575 1320 480 S1510 435 1690 500" fill="none" opacity=".2" stroke="#c56de0" stroke-width="24"></path>
+<g opacity=".38" stroke="#ff9bd7" stroke-width="3"><path d="M100 570q100 -22 180 0 M220 650q80 -18 160 0 M1160 610q120 -25 210 0 M1300 700q90 -16 170 0 M480 750q90 -16 170 0 M820 580q80 -15 150 0"></path></g>
+<!-- orillas verdes -->
+<path d="M0 380 Q180 360 350 420 Q240 445 0 530Z M1600 365 Q1400 360 1280 430 Q1430 465 1600 520Z" fill="#172b30"></path>
+<g fill="#182b2b"><use href="#tree" transform="translate(10 435) scale(1.7)"></use><use href="#tree" transform="translate(155 435) scale(1.2)"></use><use href="#tree" transform="translate(1460 430) scale(1.7)"></use><use href="#tree" transform="translate(1580 430) scale(1.5)"></use></g>
+<!-- casa ribereña -->
+<g transform="translate(1190 335)"><path d="M-12 85 L-12 185 M145 85 L145 185 M-12 185 H145" stroke="#24152d" stroke-width="10"></path><path d="M-30 82 L62 18 L166 82Z" fill="#2b1835" stroke="#d477ad" stroke-width="5"></path><rect fill="#4b2857" height="86" rx="4" stroke="#20102f" stroke-width="5" width="132" x="0" y="82"></rect><rect fill="#ffc17e" height="38" width="27" x="18" y="105"></rect><rect fill="#ffc17e" height="38" width="27" x="85" y="105"></rect><path d="M-25 170 H160" stroke="#28162f" stroke-width="9"></path></g>
+<!-- bote amazónico -->
+<g transform="translate(250 555)"><path d="M0 25 Q100 65 205 22 L182 55 Q95 82 25 55Z" fill="#20132f" stroke="#f28ac5" stroke-width="3"></path><path d="M70 22 V-25 H130 V22" fill="#75436d" stroke="#29152e" stroke-width="5"></path><path d="M58 -25 H145 L130 -42 H75Z" fill="#321d3d" stroke="#f6a0d2" stroke-width="3"></path><circle cx="90" cy="5" fill="#ffce87" r="7"></circle><circle cx="120" cy="5" fill="#ffce87" r="7"></circle></g>
+<!-- follaje colgante superior -->
+<g><use href="#leaf" transform="translate(0 40) rotate(35) scale(1.7)"></use><use href="#leaf" transform="translate(130 5) rotate(65) scale(1.3)"></use><use href="#leaf" transform="translate(1500 15) rotate(145) scale(1.8)"></use><use href="#leaf" transform="translate(1600 70) rotate(165) scale(1.5)"></use><use href="#leaf" transform="translate(1460 125) rotate(190) scale(1.1)"></use></g>
+<!-- plantas laterales -->
+<g fill="#17362f" stroke="#9b4d9d" stroke-width="2"><path d="M0 900 Q80 740 20 620 Q140 700 80 900Z"></path><path d="M0 900 Q140 800 165 660 Q185 820 70 900Z"></path><path d="M1600 900 Q1500 740 1570 610 Q1450 700 1520 900Z"></path><path d="M1600 900 Q1470 810 1440 670 Q1420 820 1530 900Z"></path></g>
+<g fill="#f15eb5"><path d="M75 790q-35 -40 -15 -75q25 20 15 75q30 -55 60 -45q-10 42 -60 45q55 8 48 42q-40 0 -48 -42q-5 50 -38 48q-4 -35 38 -48Z"></path><path d="M1500 790q-35 -40 -15 -75q25 20 15 75q30 -55 60 -45q-10 42 -60 45q55 8 48 42q-40 0 -48 -42q-5 50 -38 48q-4 -35 38 -48Z"></path></g>
+</svg>
+</div>
+<header class="topbar">
+<div class="brand">Piano Marietta<small>✦ MUNDO MUSICAL ✦</small></div>
+<button aria-label="Aguaje, mascota que regala hasta dos vidas" class="aguaje-top" id="aguajeTop" type="button"><img alt="Aguaje, gatito naranja" src="../assets/d0bdb365cd4dea40.webp"/><span>AGUAJE<small>♥ <b id="aguajeCount">0/2</b> vidas</small></span></button>
+<div class="song"><div class="song-icon">♫</div><div class="song-info"><div class="song-title" id="songName">Mi canción</div><div class="progress"><span id="progressFill"></span></div></div><div class="time" id="songTime">00:00</div></div>
+<div class="actions">
+<button class="round" id="volumeBtn" title="Silenciar">♫</button>
+<button class="round" id="musicBtn" title="Cargar música">＋</button>
+<button class="round" id="pauseBtn" title="Pausar">Ⅱ</button>
+</div>
+</header>
+<section class="hud">
+<div class="stat"><label>✦ Puntaje</label><strong id="score">0</strong></div>
+<div class="stat"><label>🏆 Récord</label><strong id="best">0</strong></div>
+<div class="stat"><label>♥ Vidas</label><strong id="lives">♥ ♥ ♥</strong></div>
+</section>
+<div class="combo"><span>COMBO</span><strong id="combo">×0</strong></div>
+<section aria-label="Zona de juego" class="stage" id="board">
+<div class="river-glow"></div>
+<div class="track" id="track"></div>
+<div class="edge left"></div><div class="edge right"></div>
+<div class="lane-line one"></div><div class="lane-line two"></div><div class="lane-line three"></div>
+<div class="tiles-layer" id="tilesLayer"></div>
+<div class="hitline"></div>
+<div class="character" id="character"><img alt="Marietta" src="../assets/8a1a89a9f3ea5ca6.webp"/></div>
+<div class="keys" id="keys">
+<button aria-label="Carril uno" class="key" data-lane="0">♪<small>D</small></button>
+<button aria-label="Carril dos" class="key" data-lane="1">♪<small>F</small></button>
+<button aria-label="Carril tres" class="key" data-lane="2">♪<small>J</small></button>
+<button aria-label="Carril cuatro" class="key" data-lane="3">♪<small>K</small></button>
+</div>
+<div id="particles"></div><div id="toast"></div>
+</section>
+<div class="overlay" id="overlay">
+<div class="panel">
+<h2 id="panelTitle">Piano Marietta</h2>
+<p id="panelText">¡Bienvenida al río Amazonas!<br/>Las notas musicales vienen hacia ti. Pulsa las teclas cuando lleguen a la línea brillante y acompaña a Marietta en esta aventura.</p>
+<button class="aguaje-rescue" id="aguajeRescue" type="button"><img alt="" src="../assets/d0bdb365cd4dea40.webp"/>TOCA A AGUAJE: +1 VIDA</button>
+<div class="music-picker">
+<label for="songSelect">♫ ELIGE TU MÚSICA</label>
+<select id="songSelect">
+<option value="sunset">🌅 Atardecer amazónico</option>
+<option value="neon">💜 Río de neón</option>
+<option value="forest">🌿 Selva encantada</option>
+<option value="whatsapp1">🎵 Solo Para Ti selva — Sonido 2000</option>
+<option value="whatsapp2">🎵 Shipbo Enamorado — Internacional Privados</option>
+<option value="whatsapp3">🎵 La Charapita — Internacional Yurimaguas</option>
+</select>
+<p class="picker-note">Las melodías incluidas tienen notas sincronizadas con el piano. Tus canciones se juegan en modo libre.</p>
+</div>
+<button class="sub" id="previewMusicBtn" type="button">▶ ESCUCHAR CANCIÓN</button>
+<button class="main" id="startBtn">▶ JUGAR</button>
+<button class="sub" id="loadFromPanel">♫ CARGAR MI MÚSICA</button>
+<p class="helper">Controles: D · F · J · K o toca las cuatro teclas en pantalla.</p>
+</div>
+</div>
+<input accept="audio/*" id="musicFile" type="file"/>
+<audio id="audio" preload="none"></audio>
+</main>
+
+<script defer="True" src="script.js"></script></body>
+</html>
